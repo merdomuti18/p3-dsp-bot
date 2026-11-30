@@ -1,13 +1,6 @@
 {
   "created": "2026-07-02",
   "positions": {
-    "THYAO": {
-      "entry_date": "2026-11-18",
-      "entry_price": 323.75,
-      "score": 0.1527,
-      "margin": 0.1599,
-      "max_gun_date": "2026-11-28"
-    },
     "BIOEN": {
       "entry_date": "2026-11-26",
       "entry_price": 14.17,
@@ -273,23 +266,18 @@
       "exit_price": 152.6,
       "pnl_pct": -3.9,
       "holding_days": 10
+    },
+    {
+      "symbol": "THYAO",
+      "entry_date": "2026-11-18",
+      "exit_date": "2026-11-30",
+      "entry_price": 323.75,
+      "exit_price": 315.5,
+      "pnl_pct": -2.55,
+      "holding_days": 12
     }
   ],
   "scan_log": [
-    {
-      "date": "2026-07-30",
-      "scanned": 79,
-      "long_signals": 28,
-      "top5": [
-        "IZMDC",
-        "TUPRS",
-        "AKSEN",
-        "SOKM",
-        "TKFEN"
-      ],
-      "entries": [],
-      "exits": []
-    },
     {
       "date": "2026-07-31",
       "scanned": 79,
@@ -1155,6 +1143,22 @@
       "exits": [
         "PGSUS"
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "scanned": 79,
+      "long_signals": 15,
+      "top5": [
+        "BIOEN",
+        "CWENE",
+        "PGSUS",
+        "THYAO",
+        "TOASO"
+      ],
+      "entries": [],
+      "exits": [
+        "THYAO"
+      ]
     }
   ],
   "cycle_monitor": {
@@ -1474,14 +1478,6 @@
     },
     "log": [
       {
-        "date": "2026-08-21",
-        "total": 78,
-        "reliable": 0,
-        "drifted": 0,
-        "refit": 0,
-        "alert_symbols": []
-      },
-      {
         "date": "2026-08-24",
         "total": 78,
         "reliable": 0,
@@ -1712,9 +1708,17 @@
         "drifted": 0,
         "refit": 0,
         "alert_symbols": []
+      },
+      {
+        "date": "2026-11-30",
+        "total": 78,
+        "reliable": 0,
+        "drifted": 0,
+        "refit": 0,
+        "alert_symbols": []
       }
     ]
   },
-  "_gen": 33,
-  "_updated_at": "2026-11-27T18:59:51.467932+03:00"
+  "_gen": 34,
+  "_updated_at": "2026-11-30T21:06:57.270091+03:00"
 }
